@@ -1,0 +1,62 @@
+{
+  "PlayerData": [
+    { "ID": 1, "Forename": "Maarten", "Surname": "Paes", "Position": "GK", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/459263.jpg" },
+    { "ID": 2, "Forename": "Emil", "Surname": "Audero", "Position": "GK", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/102749.jpg" },
+    { "ID": 3, "Forename": "Ernando", "Surname": "Ari", "Position": "GK", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/567123.jpg" },
+
+    { "ID": 4, "Forename": "Jordi", "Surname": "Amat", "Position": "CB", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/126790.jpg" },
+    { "ID": 5, "Forename": "Jay", "Surname": "Idzes", "Position": "CB", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/368042.jpg" },
+    { "ID": 6, "Forename": "Elkan", "Surname": "Baggott", "Position": "CB", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/758030.jpg" },
+    { "ID": 7, "Forename": "Justin", "Surname": "Hubner", "Position": "CB", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/727580.jpg" },
+    { "ID": 8, "Forename": "Kevin", "Surname": "Diks", "Position": "CB", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/199745.jpg" },
+    { "ID": 9, "Forename": "Sandy", "Surname": "Walsh", "Position": "RB", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/250498.jpg" },
+    { "ID": 10, "Forename": "Nathan", "Surname": "Tjoe-A-On", "Position": "LB", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/586061.jpg" },
+    { "ID": 11, "Forename": "Pratama", "Surname": "Arhan", "Position": "LB", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/655608.jpg" },
+    { "ID": 12, "Forename": "Rizky", "Surname": "Ridho", "Position": "CB", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/568269.jpg" },
+
+    { "ID": 13, "Forename": "Thom", "Surname": "Haye", "Position": "CMF", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/170631.jpg" },
+    { "ID": 14, "Forename": "Joey", "Surname": "Pelupessy", "Position": "DMF", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/183915.jpg" },
+    { "ID": 15, "Forename": "Ivar", "Surname": "Jenner", "Position": "CMF", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/879832.jpg" },
+    { "ID": 16, "Forename": "Marc", "Surname": "Klok", "Position": "CMF", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/190584.jpg" },
+    { "ID": 17, "Forename": "Marselino", "Surname": "Ferdinan", "Position": "AMF", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/823727.jpg" },
+    { "ID": 18, "Forename": "Ricky", "Surname": "Kambuaya", "Position": "CMF", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/548383.jpg" },
+
+    { "ID": 19, "Forename": "Ragnar", "Surname": "Oratmangoen", "Position": "LWF", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/472590.jpg" },
+    { "ID": 20, "Forename": "Rafael", "Surname": "Struick", "Position": "CF", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/938497.jpg" },
+    { "ID": 21, "Forename": "Ole", "Surname": "Romeny", "Position": "CF", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/649137.jpg" },
+    { "ID": 22, "Forename": "Ramadhan", "Surname": "Sananta", "Position": "CF", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/819682.jpg" },
+    { "ID": 23, "Forename": "Egy", "Surname": "Maulana Vikri", "Position": "RWF", "ImageURL": "https://img.a.transfermarkt.technology/portrait/big/476865.jpg" }
+  ],
+
+  "ClubData": [
+    {
+      "ID": 1,
+      "Name": "Indonesia National Team",
+      "ShortName": "INA",
+      "ImageURL": "https://upload.wikimedia.org/wikipedia/id/thumb/0/0c/Indonesia_national_football_team_badge.svg/512px-Indonesia_national_football_team_badge.svg.png"
+    }
+  ],
+
+  "LeagueData": [
+    {
+      "ID": 100,
+      "Name": "World Cup Mode",
+      "ImageURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/FIFA_World_Cup_2022_Logo.svg/512px-FIFA_World_Cup_2022_Logo.svg.png"
+    }
+  ],
+
+  "CupData": [
+    {
+      "ID": 200,
+      "Name": "FIFA World Cup",
+      "ImageURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/FIFA_World_Cup_2022_Logo.svg/512px-FIFA_World_Cup_2022_Logo.svg.png"
+    }
+  ],
+
+  "StadiumData": [
+    {
+      "ID": 1,
+      "Name": "Gelora Bung Karno Stadium"
+    }
+  ]
+}
